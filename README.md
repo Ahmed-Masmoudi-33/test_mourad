@@ -1,5 +1,7 @@
 # test_mourad — Auth Demo (SCRUM-3)
 
+> **PROJ-123:** Pipeline implement-agent demo — minimal, reversible README note (no runtime behavior change).
+
 A Next.js 14 App Router application with a two-page authentication flow: login and a protected welcome page.
 
 ## Features

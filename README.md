@@ -57,3 +57,17 @@ Configure in `.env` (never commit real values):
 4. Visit `/welcome` without a session → redirect to `/login`
 5. Refresh `/welcome` → user stays logged in
 6. Sign out → redirect to `/login`, `/welcome` is blocked again
+
+## Python script (SCRUM-7)
+
+A minimal hello-world script lives at the repository root.
+
+```bash
+python3 hello.py
+```
+
+Expected output:
+
+```
+hello world
+```

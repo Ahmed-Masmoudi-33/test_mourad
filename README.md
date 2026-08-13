@@ -57,3 +57,47 @@ Configure in `.env` (never commit real values):
 4. Visit `/welcome` without a session → redirect to `/login`
 5. Refresh `/welcome` → user stays logged in
 6. Sign out → redirect to `/login`, `/welcome` is blocked again
+
+## Tic-Tac-Toe (SCRUM-6)
+
+A standalone two-player tic-tac-toe game lives in `tictactoe/`. It uses vanilla HTML, CSS, and JavaScript with no build step and does not affect the Next.js auth demo above.
+
+### How to play locally
+
+**Option A — open directly in a browser:**
+
+Open `tictactoe/index.html` in Chrome, Firefox, or Safari.
+
+**Option B — serve statically:**
+
+```bash
+# from the tictactoe folder
+npx serve .
+# or
+python3 -m http.server 8080
+```
+
+Then open the URL shown in the terminal (e.g. `http://localhost:8080`).
+
+### Game rules
+
+- Two players alternate **X** and **O**; X goes first.
+- Click a cell (or focus it and press Enter/Space) to place a mark.
+- First player to get three in a row (horizontal, vertical, or diagonal) wins.
+- If the board fills with no winner, the game is a draw.
+- **New Game** clears the board but keeps session scores.
+- **Reset Score** zeroes X wins, O wins, and draws, then starts a fresh board.
+
+### Manual test checklist
+
+- [ ] Turns alternate X → O → X …
+- [ ] Clicks on occupied cells are ignored
+- [ ] Clicks after win or draw are ignored
+- [ ] Each win pattern (3 rows, 3 columns, 2 diagonals) is detected and highlighted
+- [ ] Draw is detected when the board is full
+- [ ] Score counters update only when a round ends
+- [ ] **New Game** resets the board but preserves scores
+- [ ] **Reset Score** zeroes all counters
+- [ ] Layout is usable on mobile and desktop
+- [ ] Cells are keyboard-accessible (Tab, Enter, Space)
+- [ ] `npm run dev` for the Next.js app still works unchanged

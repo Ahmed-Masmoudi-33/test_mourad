@@ -71,3 +71,35 @@ Expected output:
 ```
 hello world
 ```
+
+## Python script (SCRUM-9)
+
+A Fibonacci demo script with recursive, dynamic-programming, and iterative implementations lives at the repository root.
+
+```bash
+python3 fibonacci.py
+```
+
+Expected output (excerpt):
+
+```
+Fibonacci (0-indexed: F(0)=0, F(1)=1)
+----------------------------------------
+n=0:
+  fib_recursive(n) = 0
+  fib_dp(n) = 0
+  fib_iterative(n) = 0
+  => OK — all methods agree
+
+n=5:
+  fib_recursive(n) = 5
+  fib_dp(n) = 5
+  fib_iterative(n) = 5
+  => OK — all methods agree
+
+n=10:
+  fib_recursive(n) = 55
+  fib_dp(n) = 55
+  fib_iterative(n) = 55
+  => OK — all methods agree
+```
